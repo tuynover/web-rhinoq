@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Next.js
+.next/
+out/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Tooling output
+coverage/
+*.tsbuildinfo
+.vercel/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
