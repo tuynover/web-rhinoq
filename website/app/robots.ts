@@ -1,2 +1,13 @@
-// RhinoQ scaffold placeholder.
-// TODO: Implement this module in a later development phase.
+import type { MetadataRoute } from 'next';
+
+export const dynamic = 'force-static';
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: {
+      userAgent: '*',
+      allow: '/',
+    },
+    sitemap: 'https://rhinoq.dev/sitemap.xml',
+  };
+}
